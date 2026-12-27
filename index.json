@@ -88,6 +88,14 @@
     {
       "name": "微博（原色）",
       "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/weibo-original.png"
+    },
+    {
+      "name": "锤子科技（透明）",
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/smartisan-transparent.png"
+    },
+    {
+      "name": "锤子科技（原色）",
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/smartisan-original.png"
     }
   ]
 }
