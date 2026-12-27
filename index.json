@@ -3,107 +3,115 @@
   "icons": [
     {
       "name": "巴哈姆特（透明）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/bahamut-transparent.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/bahamut-transparent.png"
     },
     {
       "name": "巴哈姆特（原色）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/bahamut-original.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/bahamut-original.png"
     },
     {
       "name": "动画疯（透明）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/anigamer-transparent.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/anigamer-transparent.png"
     },
     {
       "name": "动画疯（原色）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/anigamer-original.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/anigamer-original.png"
     },
     {
       "name": "交管12123（透明）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/jiaoguan12123-transparent.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/jiaoguan12123-transparent.png"
     },
     {
       "name": "交管12123（原色）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/jiaoguan12123-original.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/jiaoguan12123-original.png"
     },
     {
       "name": "动漫共和国（透明）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/dongman-transparent.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/dongman-transparent.png"
     },
     {
       "name": "动漫共和国（原色）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/dongman-original.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/dongman-original.png"
     },
     {
       "name": "学习通（透明）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/xuexitong-transparent.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/xuexitong-transparent.png"
     },
     {
       "name": "学习通（原色）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/xuexitong-original.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/xuexitong-original.png"
     },
     {
       "name": "志愿榆林（透明）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/zhiyuanyun-transparent.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/zhiyuanyun-transparent.png"
     },
     {
       "name": "志愿榆林（原色）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/zhiyuanyun-original.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/zhiyuanyun-original.png"
     },
     {
       "name": "EA（透明）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/ea-transparent.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/ea-transparent.png"
     },
     {
       "name": "EA（原色）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/ea-original.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/ea-original.png"
     },
     {
       "name": "EA 图标（透明）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/ea-icon-transparent.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/ea-icon-transparent.png"
     },
     {
       "name": "EA 图标（原色）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/ea-icon-original.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/ea-icon-original.png"
     },
     {
       "name": "像素酒馆（透明）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/xstavern-transparent.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/xstavern-transparent.png"
     },
     {
       "name": "像素酒馆（原色）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/xstavern-original.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/xstavern-original.png"
     },
     {
       "name": "蓝奏云（透明）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/lanzou-transparent.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/lanzou-transparent.png"
     },
     {
       "name": "蓝奏云（原色）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/lanzou-original.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/lanzou-original.png"
     },
     {
       "name": "微博（透明）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/weibo-transparent.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/weibo-transparent.png"
     },
     {
       "name": "微博（原色）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/weibo-original.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/weibo-original.png"
     },
     {
       "name": "锤子科技（透明）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/smartisan-transparent.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/smartisan-transparent.png"
     },
     {
       "name": "锤子科技（原色）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/smartisan-original.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/smartisan-original.png"
     },
     {
       "name": "火绒安全（透明）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/huorong-transparent.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/huorong-transparent.png"
     },
     {
       "name": "火绒安全（原色）",
-      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@e11740de3b752e0da82b3df6c51dafd20cbfdcc6/png/huorong-original.png"
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/huorong-original.png"
+    },
+    {
+      "name": "Bangumi 番组计划（透明）",
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/bangumi-transparent.png"
+    },
+    {
+      "name": "Bangumi 番组计划（原色）",
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@b1792e8f4f080ed26b26d8adc12812d37ef780c2/png/bangumi-original.png"
     }
   ]
 }
