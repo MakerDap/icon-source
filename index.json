@@ -1,0 +1,67 @@
+{
+  "name": "icon-source",
+  "owner": "MakerDap",
+  "count": 10,
+  "icons": [
+    {
+      "name": "巴哈姆特",
+      "id": "bahamut",
+      "transparent": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/bahamut-transparent.png",
+      "white_bg": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/bahamut-white-bg.png"
+    },
+    {
+      "name": "动画疯",
+      "id": "anigamer",
+      "transparent": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/anigamer-transparent.png",
+      "white_bg": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/anigamer-white-bg.png"
+    },
+    {
+      "name": "交管12123",
+      "id": "jiaoguan12123",
+      "transparent": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/jiaoguan12123-transparent.png",
+      "white_bg": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/jiaoguan12123-white-bg.png"
+    },
+    {
+      "name": "动漫共和国",
+      "id": "dongman",
+      "transparent": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/dongman-transparent.png",
+      "white_bg": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/dongman-white-bg.png"
+    },
+    {
+      "name": "学习通",
+      "id": "xuexitong",
+      "transparent": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/xuexitong-transparent.png",
+      "white_bg": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/xuexitong-white-bg.png"
+    },
+    {
+      "name": "志愿榆林",
+      "id": "zhiyuanyun",
+      "transparent": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/zhiyuanyun-transparent.png",
+      "white_bg": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/zhiyuanyun-white-bg.png"
+    },
+    {
+      "name": "EA (Electronic Arts)",
+      "id": "ea",
+      "transparent": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/ea-transparent.png",
+      "white_bg": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/ea-white-bg.png"
+    },
+    {
+      "name": "EA 图标",
+      "id": "ea-icon",
+      "transparent": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/ea-icon-transparent.png",
+      "white_bg": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/ea-icon-white-bg.png"
+    },
+    {
+      "name": "像素酒馆",
+      "id": "xstavern",
+      "transparent": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/xstavern-transparent.png",
+      "white_bg": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/xstavern-white-bg.png"
+    },
+    {
+      "name": "蓝奏云",
+      "id": "lanzou",
+      "transparent": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/lanzou-transparent.png",
+      "white_bg": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/lanzou-white-bg.png"
+    }
+  ]
+}
