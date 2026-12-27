@@ -136,6 +136,14 @@
     {
       "name": "HIKARI FIELD 光之领域（原色）",
       "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@016d0ec93aab33b2ff0bd6dca9ff9967191a9f0b/png/hikarifield-original.png"
+    },
+    {
+      "name": "123云盘（透明）",
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@016d0ec93aab33b2ff0bd6dca9ff9967191a9f0b/png/123pan-transparent.png"
+    },
+    {
+      "name": "123云盘（原色）",
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@016d0ec93aab33b2ff0bd6dca9ff9967191a9f0b/png/123pan-original.png"
     }
   ]
 }
