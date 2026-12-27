@@ -80,6 +80,14 @@
     {
       "name": "蓝奏云（原色）",
       "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/lanzou-original.png"
+    },
+    {
+      "name": "微博（透明）",
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/weibo-transparent.png"
+    },
+    {
+      "name": "微博（原色）",
+      "url": "https://cdn.jsdelivr.net/gh/MakerDap/icon-source@main/png/weibo-original.png"
     }
   ]
 }
